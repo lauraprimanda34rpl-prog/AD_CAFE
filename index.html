@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafe AD — Selamat Datang</title>
+  <meta name="description" content="Cafe AD — kopi spesial, makanan lezat, suasana nyaman.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#faf7f3;
+      --accent:#7b3fe4;
+      --muted:#6b6b6b;
+      --card:#ffffff;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#111}
+    header{background:linear-gradient(180deg, rgba(0,0,0,0.3), rgba(0,0,0,0.1)), url('https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1600&q=60') center/cover no-repeat; color:#fff}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:20px 28px}
+    .brand{display:flex; gap:12px; align-items:center}
+    .brand h1{font-family:'Playfair Display', serif; margin:0; letter-spacing:1px}
+    nav a{color:#fff; text-decoration:none; margin-left:18px; font-weight:600}
+    .hero{padding:72px 28px 120px; text-align:left; max-width:1100px; margin:0 auto}
+    .hero h2{font-family:'Playfair Display', serif; font-size:48px; margin:0 0 10px}
+    .hero p{margin:0 0 20px; color:#f0e9e6}
+    .btn{background:var(--accent); color:#fff; padding:12px 18px; border-radius:10px; text-decoration:none; display:inline-block; font-weight:700}
+
+    main{max-width:1100px; margin:34px auto; padding:0 20px}
+    .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px}
+    .card{background:var(--card); padding:18px; border-radius:12px; box-shadow:0 6px 18px rgba(20,20,20,0.06)}
+    .card h3{margin-top:0}
+    .menu-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px}
+    .menu-item{background:linear-gradient(180deg,#fff,#fbfbfb); padding:12px; border-radius:10px}
+    .flex{display:flex; gap:12px; align-items:center}
+
+    .gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+    .gallery img{width:100%; height:160px; object-fit:cover; border-radius:8px}
+
+    footer{padding:28px; text-align:center; color:var(--muted)}
+
+    /* responsive */
+    @media(max-width:800px){
+      .hero h2{font-size:32px}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      header{background-position:top}
+    }
+    @media(max-width:480px){
+      .nav{padding:12px}
+      .hero{padding:40px 16px 80px}
+      nav a{display:none}
+    }
+
+    /* small form styles */
+    .contact-form{display:grid; gap:8px}
+    input, textarea{padding:10px; border-radius:8px; border:1px solid #e6e6e6; width:100%}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+          <rect width="24" height="24" rx="6" fill="white" opacity="0.06"></rect>
+          <path d="M8 12a4 4 0 018 0v3a3 3 0 01-3 3h-2a3 3 0 01-3-3v-3z" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <div>
+          <h1>Cafe AD</h1>
+          <div style="font-size:12px;color:rgba(255,255,255,0.85)">Kopi spesial · Makanan · Suasana nyaman</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <h2>Selamat datang di Cafe AD</h2>
+      <p>Nikmati kopi pilihan, camilan rumahan, dan suasana hangat. Cocok untuk ngopi, kerja, dan berkumpul.</p>
+      <a class="btn" href="#menu">Lihat Menu</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h3>Tentang Cafe AD</h3>
+      <p>Terletak di Malang kota, Cafe AD menghadirkan pengalaman kopi yang bersahaja namun penuh cita rasa.
+         Kami memilih biji kopi lokal, memanggang dengan seksama, dan menyajikannya dengan sentuhan kreatif. Ruang kami nyaman untuk teman nongkrong atau bekerja sejenak.</p>
+    </section>
+
+    <section id="menu" style="margin-top:18px">
+      <div class="cards">
+        <div class="card">
+          <h3>Minuman Unggulan</h3>
+          <div class="menu-grid" style="margin-top:12px">
+            <div class="menu-item">
+              <strong>Matcha</strong>
+              <div style="font-size:13px;color:var(--muted)">Single shot, crema tebal</div>
+            </div>
+            <div class="menu-item">
+              <strong>Chocolate</strong>
+              <div style="font-size:13px;color:var(--muted)">Lembut & creamy</div>
+            </div>
+            <div class="menu-item">
+              <strong>Latte</strong>
+              <div style="font-size:13px;color:var(--muted)">Disajikan dingin, smooth</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Makanan Ringan</h3>
+          <div style="margin-top:12px">
+            <div class="flex"><div style="flex:1"><strong>Cheese Cake</strong><div style="font-size:13px;color:var(--muted)">Rumahan, moist</div></div><div>Rp25.000</div></div>
+            <div class="flex" style="margin-top:8px"><div style="flex:1"><strong>Pastry</strong><div style="font-size:13px;color:var(--muted)">Classic, porsi besar</div></div><div>Rp35.000</div></div>
+            <div class="flex" style="margin-top:8px"><div style="flex:1"><strong>Chicken Beef Burger</strong><div style="font-size:13px;color:var(--muted)">Sehat & nikmat</div></div><div>Rp32.000</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Jam Buka & Info</h3>
+          <p style="margin:6px 0">Senin - Minggu: 07:00 - 22:00</p>
+          <p style="margin:6px 0">Alamat: Jl.Sawojajar 817, Kota Malang</p>
+          <p style="margin:6px 0">Telp: 0812-xxxx-xxxx</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" style="margin-top:24px">
+      <h3>Galeri</h3>
+      <div class="gallery" style="margin-top:12px">
+        <img src="https://i.pinimg.com/736x/15/03/a9/1503a9dc547f5b169613f2f046c941df.jpg" alt="coffee 1">
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=60" alt="coffee 2">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=60" alt="interior">
+      </div>
+    </section>
+
+    <section id="kontak" style="margin-top:24px" class="card">
+      <h3>Kontak & Reservasi</h3>
+      <p>Isi form untuk menanyakan reservasi atau acara kecil.</p>
+      <form class="contact-form" onsubmit="submitForm(event)">
+        <input type="text" id="name" placeholder="Nama" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="message" rows="4" placeholder="Pesan / tanggal reservasi" required></textarea>
+        <div style="display:flex; gap:8px; align-items:center">
+          <button class="btn" type="submit">Kirim</button>
+          <div style="color:var(--muted); font-size:13px">Kami akan membalas via email.</div>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:1100px;margin:0 auto;padding:0 20px">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+        <div>© <strong>Cafe AD</strong> — Semua hak dilindungi</div>
+        <div style="color:var(--muted);font-size:13px">Ikuti kami di Instagram: <strong>@cafe_ad</strong></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function submitForm(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const message=document.getElementById('message').value.trim();
+      if(!name||!email||!message){
+        alert('Isi semua field, ya.');
+        return;
+      }
+      // Karena ini template statis, kita hanya tampilkan pesan sukses.
+      alert('Terima kasih, '+name+'! Pesanmu telah terkirim (simulasi).');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
